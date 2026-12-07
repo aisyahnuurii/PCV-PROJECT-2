@@ -274,9 +274,9 @@ Jarak terukur stereo saat pengambilan: orang ± 248 cm, objek ± 223 cm.
 | Tabel error | `err.png` |
 
 **Video:**
-- Video mentah (`kiri.mp4`, `kanan.mp4`): [GANTI_DENGAN_LINK_GOOGLE_DRIVE]([https://drive.google.com/](https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing))
-- Video hasil (`hasil.mp4`): [GANTI_DENGAN_LINK_GOOGLE_DRIVE](h[ttps://drive.google.com/](https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing))
-- Dataset foto kalibrasi (`kalib/`): [GANTI_DENGAN_LINK_GOOGLE_DRIVE]([https://drive.google.com/](https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing))
+- Video mentah (`kiri.mp4`, `kanan.mp4`): (https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing))
+- Video hasil (`hasil.mp4`): (https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing))
+- Dataset foto kalibrasi (`kalib/`): [[GANTI_DENGAN_LINK_GOOGLE_DRIVE](https://drive.google.com/drive/folders/1x5EVGSW11d597WFH5byhfsqQUWO0CP6W?usp=sharing)]
 
 
 ---
