@@ -1,4 +1,4 @@
-# Pengukuran Dimensi Objek & Tinggi Orang dengan Stereo Kamera (2 Webcam)
+# Proyek 2 PCV: Stereo Kamera (2 Webcam)
 
 Proyek Python + OpenCV yang mengukur **tinggi orang** subjek dan **panjang / lebar / tinggi sebuah objek** menggunakan dua webcam yang dipasang berdampingan (stereo vision). Hasilnya dibandingkan dengan metode **single camera** (satu kamera + asumsi jarak) untuk menunjukkan peran informasi kedalaman.
 
